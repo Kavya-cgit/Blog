@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Custom Blog UI Styles */
+.custom-title {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  letter-spacing: 1px;
+  color: #2563eb;
+}
+
+.custom-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.custom-btn {
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.custom-btn:hover {
+  background-color: #1e40af;
+}
+
+.custom-input, .custom-textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  width: 100%;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+.custom-textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.custom-sidebar {
+  background: #fff;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.04);
+  padding: 2rem 1rem;
+  min-height: 100vh;
+}
+.custom-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.custom-link:hover {
+  color: #1e40af;
+}
+
+/* Custom styles */
+.custom-title {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  letter-spacing: 1px;
+}  
